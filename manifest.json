@@ -1,0 +1,27 @@
+{
+  "name": "クラスアンケート｜紙のアンケートの入力と集計",
+  "short_name": "クラスアンケート",
+  "description": "質問を作る：1つ選ぶ／いくつでも選ぶ／段階（そう思う〜思わない）／自由記述。紙の用紙を印刷（記名・無記名、A4に1枚または2枚）。回収したら、1人1行の入力表に数字キーで入力：1問ずつ自動で次へ進み、複数選択は「13」のように続けて、自由記",
+  "id": "/class-enquete/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
